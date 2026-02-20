@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyBoost | L'IA au service de votre réussite</title>
+    <meta name="description"
+        content="Générez instantanément des flashcards et des quiz à partir de vos cours grâce à l'IA.">
+
+    <!-- Google Fonts: Inter & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i data-lucide="brain-circuit" class="logo-icon"></i>
+                <span>StudyBoost</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#how-it-works" class="nav-link">Comment ça marche</a></li>
+                <li><a href="#pricing" class="nav-link">Abonnements</a></li>
+                <li class="auth-buttons">
+                    <button id="login-btn" class="btn btn-outline">Se connecter</button>
+                    <button id="signup-btn" class="btn btn-primary">S'inscrire</button>
+                </li>
+                <li>
+                    <button id="theme-toggle" class="theme-btn" aria-label="Changer de thème">
+                        <i data-lucide="sun" class="sun-icon"></i>
+                        <i data-lucide="moon" class="moon-icon"></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Réviser plus intelligemment, pas plus dur.</h1>
+                    <p>Transformez vos cours en flashcards et quiz interactifs en un clic grâce à notre IA pédagogique.
+                        Créez votre compte pour commencer.</p>
+                    <div class="hero-ctas">
+                        <button class="btn btn-primary btn-lg" id="hero-cta">Commencer maintenant</button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="floating-card quiz-card">
+                        <i data-lucide="help-circle"></i>
+                        <span>Quiz #1: Quel est...</span>
+                    </div>
+                    <div class="floating-card flash-card">
+                        <i data-lucide="layers"></i>
+                        <span>Flashcard générée !</span>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1471&auto=format&fit=crop"
+                        alt="Étudiant travaillant" class="hero-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section id="how-it-works" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Comment ça marche</h2>
+                    <p>Une méthode simple en 3 étapes pour booster vos révisions.</p>
+                </div>
+
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-icon-wrapper">
+                            <i data-lucide="file-text"></i>
+                            <span class="step-number">1</span>
+                        </div>
+                        <h3>Collez votre texte</h3>
+                        <p>Importez vos notes de cours ou collez directement le texte à analyser dans notre zone
+                            intelligente.</p>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-icon-wrapper">
+                            <i data-lucide="cpu"></i>
+                            <span class="step-number">2</span>
+                        </div>
+                        <h3>L'IA analyse</h3>
+                        <p>Notre intelligence artificielle identifie les concepts clés et les points essentiels de votre
+                            contenu.</p>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-icon-wrapper">
+                            <i data-lucide="sparkles"></i>
+                            <span class="step-number">3</span>
+                        </div>
+                        <h3>Révisez !</h3>
+                        <p>Générez instantanément des flashcards et des quiz interactifs personnalisés pour tester vos
+                            connaissances.</p>
+                    </div>
+                </div>
+
+                <div class="center-cta">
+                    <button class="btn btn-primary btn-lg" onclick="document.getElementById('signup-btn').click()">Créer
+                        mon compte</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Abonnements</h2>
+                    <p>Choisissez la formule premium qui correspond à vos besoins d'apprentissage.</p>
+                </div>
+
+                <div class="pricing-grid">
+                    <!-- Monthly -->
+                    <div class="pricing-card featured">
+                        <h3>Abonnement Mensuel</h3>
+                        <div class="price">4,99€<span> / mois</span></div>
+                        <ul class="features">
+                            <li><i data-lucide="check"></i> Générations illimitées</li>
+                            <li><i data-lucide="check"></i> Accès complet aux fonctionnalités</li>
+                            <li><i data-lucide="check"></i> Support prioritaire</li>
+                            <li><i data-lucide="check"></i> Export PDF & Quiz</li>
+                        </ul>
+                        <button class="btn btn-primary full-width"
+                            onclick="document.getElementById('signup-btn').click()">Choisir cette formule</button>
+                    </div>
+
+                    <!-- Annual -->
+                    <div class="pricing-card">
+                        <span class="badge">Économisez 15%</span>
+                        <h3>Abonnement Annuel</h3>
+                        <div class="price">50€<span> / an</span></div>
+                        <ul class="features">
+                            <li><i data-lucide="check"></i> Générations illimitées</li>
+                            <li><i data-lucide="check"></i> Prix réduit (4,16€/mois)</li>
+                            <li><i data-lucide="check"></i> Accès prioritaire</li>
+                            <li><i data-lucide="check"></i> Toutes les mises à jour</li>
+                        </ul>
+                        <button class="btn btn-outline full-width"
+                            onclick="document.getElementById('signup-btn').click()">Choisir cette formule</button>
+                    </div>
+                </div>
+
+                <!-- Payment Info -->
+                <div class="payment-info">
+                    <div class="secure-badge">
+                        <i data-lucide="shield-check"></i>
+                        <span>Paiement 100% sécurisé via PayPal</span>
+                    </div>
+                    <p class="payment-note">
+                        Pour activer votre abonnement après la création de votre compte, envoyez le paiement à : <a
+                            href="https://paypal.me/RutheesR" target="_blank">paypal.me/RutheesR</a>
+                    </p>
+                    <div class="payment-steps">
+                        <div class="pay-step">
+                            <i data-lucide="credit-card"></i>
+                            <span>1. Payez sur PayPal</span>
+                        </div>
+                        <div class="pay-step">
+                            <i data-lucide="mail"></i>
+                            <span>2. Recevez la confirmation</span>
+                        </div>
+                        <div class="pay-step">
+                            <i data-lucide="unlock"></i>
+                            <span>3. Accès débloqué</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i data-lucide="brain-circuit"></i>
+                    <span>StudyBoost</span>
+                </div>
+                <p>&copy; 2024 StudyBoost. Tous droits réservés. Sécurisé via HTTPS.</p>
+                <div class="socials">
+                    <i data-lucide="twitter"></i>
+                    <i data-lucide="github"></i>
+                    <i data-lucide="linkedin"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="auth-modal" class="modal">
+        <div class="modal-content">
+            <button class="close-modal"><i data-lucide="x"></i></button>
+            <div class="auth-tabs">
+                <button class="auth-tab active" data-tab="login">Connexion</button>
+                <button class="auth-tab" data-tab="signup">Inscription</button>
+            </div>
+
+            <form id="login-form" class="auth-form">
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="votre@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Mot de passe</label>
+                    <input type="password" placeholder="••••••••" required>
+                </div>
+                <a href="#" class="forgot-password">Mot de passe oublié ?</a>
+                <button type="submit" class="btn btn-primary full-width">Se connecter</button>
+            </form>
+
+            <form id="signup-form" class="auth-form hidden">
+                <div class="form-group">
+                    <label>Nom complet</label>
+                    <input type="text" placeholder="Jean Dupont" required>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="votre@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Mot de passe</label>
+                    <input type="password" placeholder="••••••••" required>
+                </div>
+                <p class="privacy-note">En vous inscrivant, vous acceptez nos conditions de protection des données.</p>
+                <button type="submit" class="btn btn-primary full-width">S'inscrire</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+
+</html>
